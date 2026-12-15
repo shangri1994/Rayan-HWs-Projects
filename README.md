@@ -1,4 +1,4 @@
-# Machine Learning & Deep Learning — Homework and Project Portfolio
+# Machine Learning & Deep Learning — Homeworks and Projects
 
 This repository contains homework assignments and practical projects completed in machine learning, deep learning, and computer vision. The notebooks cover classical machine learning, neural networks, image classification, semantic segmentation, hierarchical robustness, and generative models, with implementations and experiments primarily using Python and PyTorch.
 
@@ -6,7 +6,7 @@ This repository contains homework assignments and practical projects completed i
 
 | Assignment / project | Topics | Notebook |
 |---|---|---|
-| **Homework 1 — Introduction to Machine Learning** | Credit card fraud detection, imbalanced classification, model evaluation, and K-means image segmentation | [Open notebook](<HW1_Credit_Card_Fraud_Detection(1).ipynb>) |
+| **Homework 1 — Introduction to Machine Learning** | Credit card fraud detection, imbalanced classification, model evaluation, and K-means image segmentation | [Open notebook](<HW1_Credit_Card_Fraud_Detection.ipynb>) |
 | **Homework 2 — Neural Networks and Deep Learning** | Binary classification, regression, CNN-based image classification, and transfer learning with AlexNet | [Open notebook](<HW2_CNNs and Image Classification.ipynb>) |
 | **Homework 3 — Variational Autoencoder and Stable Diffusion** | VAE implementation on MNIST, latent-space analysis, and text-conditioned image generation with Stable Diffusion | [Open notebook](<HW3_Variational_Autoencoder and Stable Diffusion.ipynb>) |
 | **Project 1 — Noisy Birds Classification** | Four-class bird/toy-bird image classification, transfer learning with DenseNet121, label smoothing, and early stopping | [Open notebook](P1_Noisy_Birds_Classification.ipynb) |
@@ -76,7 +76,7 @@ The notebook reports an average test reconstruction error of approximately **19,
 
 The Stable Diffusion section demonstrates **inference with pretrained models**; it does not fine-tune or train Stable Diffusion.
 
-## Additional computer vision and robustness projects
+## Main computer vision and robustness projects
 
 ### 4. Noisy Birds Classification
 
